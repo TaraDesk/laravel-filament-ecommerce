@@ -1,0 +1,21 @@
+name;description;image;category_id;size;unit;price
+Backpack;A durable canvas backpack with padded shoulder straps, multiple compartments, and a water-resistant exterior—ideal for school, travel, or everyday use.;Backpack.png;4;L,XL;12,8;49.99,54.99
+Baseball Cap;A classic six-panel baseball cap made from breathable cotton, featuring an adjustable metal buckle strap and embroidered eyelets for ventilation.;Baseball Cap.png;4;M,L,XL;20,15,10;19.99,21.99,23.99
+Capri Pants;Lightweight capri pants made from soft, stretchable fabric, perfect for warm-weather comfort and style. Features an elastic waistband and side pockets.;Capri Pants.png;2;S,M,L,XL;18,24,20,12;34.99,39.99,44.99,49.99
+Crewneck;A relaxed-fit crewneck sweatshirt made from brushed fleece, providing warmth without bulk. Ribbed cuffs and hem ensure a snug fit.;Crewneck.png;1;S,M,L,XL;10,20,25,15;39.99,44.99,49.99,54.99
+Culottes;Chic and breathable culottes with a high waist and pleated front design, offering elegance and mobility for work or casual settings.;Culottes.png;2;S,M,L;14,18,10;42.99,47.99,52.99
+Dress Shoes;Premium leather dress shoes with a sleek design, cushioned insole, and slip-resistant outsole—ideal for business attire or formal events.;Dress Shoes.png;3;39,40,41,42,43,44,45;10,8,6,10,7,5,4;89.99,89.99,94.99,94.99,99.99,99.99,104.99
+Duffel Bag;A spacious duffel bag crafted from tough polyester with reinforced handles, adjustable shoulder strap, and zippered compartments for secure storage.;Duffel Bag.png;4;L,XL;8,6;59.99,64.99
+High-top Sneakers;Trendy high-top sneakers made from a breathable mesh and faux leather blend, designed for streetwear and active lifestyles.;High-top Sneakers.png;3;39,40,41,42,43,44,45;6,8,10,12,9,7,5;69.99,69.99,74.99,74.99,79.99,79.99,84.99
+Hoodie;Cozy hoodie lined with thermal fleece and equipped with a drawstring hood and kangaroo pocket—ideal for cold days or lounging.;Hoodie.png;1;S,M,L,XL;14,18,20,16;44.99,49.99,54.99,59.99
+Jogger Pants;Athletic jogger pants made from a breathable cotton-blend fabric, with ribbed cuffs and adjustable waistband for a personalized fit.;Jogger Pants.png;2;S,M,L,XL;10,14,12,10;39.99,44.99,49.99,54.99
+Messenger Bag;Modern messenger bag featuring an adjustable strap, magnetic closure, and interior padding to safely store your laptop and essentials.;Messenger Bag.png;4;L,XL;6,5;54.99,59.99
+Overalls;Durable denim overalls with classic buckle straps, side button closures, and front patch pocket—designed for utility and comfort.;Overalls.png;2;S,M,L;12,10,8;59.99,64.99,69.99
+Polo Shirt;A soft and stylish polo shirt made from breathable cotton pique fabric, featuring a two-button placket and ribbed collar for a refined look.;Polo Shirt.png;1;S,M,L,XL;18,24,20,12;29.99,34.99,39.99,44.99
+Skirt;Flowy A-line skirt with an elastic waistband and lightweight lining, offering movement and comfort for both casual and semi-formal wear.;Skirt.png;2;S,M,L;10,12,8;34.99,39.99,44.99
+Slip-on Shoes;Easy-to-wear slip-on shoes with a cushioned footbed and elastic side panels for maximum comfort and convenience.;Slip-on Shoes.png;3;38,39,40,41,42,43;6,8,7,10,5,4;59.99,59.99,64.99,64.99,69.99,69.99
+Sneakers;Multi-purpose sneakers with a lightweight design, memory foam insole, and breathable upper—great for casual or light athletic use.;Sneakers.png;3;38,39,40,41,42,43,44,45;5,6,8,7,10,9,5,4;64.99,64.99,69.99,69.99,74.99,74.99,79.99,79.99
+Sport Sandals;Adjustable sport sandals made with quick-dry webbing, cushioned soles, and excellent grip for outdoor adventures and daily wear.;Sport Sandals.png;3;38,39,40,41,42,43;7,8,6,5,5,4;49.99,49.99,54.99,54.99,59.99,59.99
+Tote Bag;Eco-friendly cotton tote bag with reinforced stitching and long handles—great for shopping, work, or the beach.;Tote Bag.png;4;L,XL;10,7;24.99,29.99
+V-neck Tee;A lightweight, breathable v-neck t-shirt made with soft cotton and a tailored fit—perfect as a wardrobe essential or layering piece.;V-neck Tee.png;1;S,M,L,XL;20,22,18,16;19.99,24.99,29.99,34.99
+Zip-up Track Jacket;Performance track jacket with a zip-up front, breathable mesh lining, and elastic cuffs—ideal for warmups or streetwear.;Zip-up Track Jacket.png;1;S,M,L,XL;12,16,14,10;49.99,54.99,59.99,64.99
